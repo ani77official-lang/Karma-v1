@@ -1,0 +1,15 @@
+{
+  "name": "karma-ai",
+  "version": "4.0.0",
+  "description": "Karma AI — Premium Multi-AI Chat",
+  "main": "server.js",
+  "scripts": {
+    "start": "python app.py &",
+    "node": "node server.js",
+    "dev": "python app.py & node server.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
